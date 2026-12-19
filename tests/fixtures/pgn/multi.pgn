@@ -1,0 +1,22 @@
+[Event "Game one"]
+[White "A"]
+[Black "B"]
+[Date "2025.01.01"]
+[Result "1/2-1/2"]
+
+1. d4 d5 2. c4 e6 1/2-1/2
+
+[Event "Game two"]
+[White "C"]
+[Black "D"]
+[Date "2025.01.02"]
+[Result "*"]
+
+1.e4 c5 2.Nf3 d6 *
+
+[Event "Game three"]
+[White "E"]
+[Black "F"]
+[Result "0-1"]
+
+1. e4 e5 2. Bc4 Nc6 3. Qh5 Nf6 4. Qxf7+ 0-1

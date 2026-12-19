@@ -1,0 +1,5469 @@
+[
+ {
+  "id": "cm0001",
+  "fen": "1b3rk1/1p3ppp/3Np3/p1p5/P1PQ2nq/1P2Pb2/1B3P1P/3RK1R1 b - - 2 26",
+  "lastMove": "d2d4",
+  "moves": [
+   "h4f2"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0002",
+  "fen": "1b6/8/p6R/knQ5/2P1B1p1/P1P3P1/2P2P2/2B2K2 w - - 1 41",
+  "lastMove": "d6b5",
+  "moves": [
+   "c5b4"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0003",
+  "fen": "1k4r1/p7/bp4p1/2R5/P2pP3/1P6/4r1Pp/3K4 b - - 2 35",
+  "lastMove": "c2d1",
+  "moves": [
+   "h2h1q"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "promotion",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0004",
+  "fen": "1N4Q1/4R3/p6k/P7/3B4/5PK1/8/8 w - - 3 77",
+  "lastMove": "h5h6",
+  "moves": [
+   "e7h7"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0005",
+  "fen": "1q6/8/5p2/2k5/K7/8/8/8 b - - 4 72",
+  "lastMove": "a5a4",
+  "moves": [
+   "b8b4"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0006",
+  "fen": "1R2r1k1/5pp1/7p/p1PPq3/P7/7P/4BpP1/3R1n1K b - - 7 45",
+  "lastMove": "h2h1",
+  "moves": [
+   "e5h2"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0007",
+  "fen": "1r4k1/8/1p3p1Q/p3qN1p/Pp6/1P6/2P3PP/4RR1K w - - 0 38",
+  "lastMove": "f7f6",
+  "moves": [
+   "h6g7"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0008",
+  "fen": "1R6/2Q5/8/6P1/k7/6pK/8/8 w - - 2 60",
+  "lastMove": "b5a4",
+  "moves": [
+   "c7a7"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0009",
+  "fen": "1R6/5R2/8/2pPB3/2P2P1P/k2P4/4K3/8 w - - 1 51",
+  "lastMove": "b4a3",
+  "moves": [
+   "f7a7"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0010",
+  "fen": "2k5/p3nBbp/4b1p1/1p2P3/3rq3/P7/5PPP/5K1R b - - 3 24",
+  "lastMove": "e2f1",
+  "moves": [
+   "d4d1"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0011",
+  "fen": "2k5/p3nbbp/6p1/1p2P3/3rq3/P6P/5PP1/5K1R b - - 0 25",
+  "lastMove": "h2h3",
+  "moves": [
+   "d4d1"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0012",
+  "fen": "2k5/p5pp/8/4rq2/7P/6K1/1r6/8 b - - 2 38",
+  "lastMove": "g2g3",
+  "moves": [
+   "e5e3"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0013",
+  "fen": "2kr3r/ppp2ppp/B1n5/4Pb2/1q3B2/5P2/P5PP/R1K3NR b - - 7 16",
+  "lastMove": "d1c1",
+  "moves": [
+   "b4c3"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0014",
+  "fen": "2nk3r/pQ4p1/n2bpp2/R7/3P3p/5N1P/1P1N1PP1/2R4K w - - 1 26",
+  "lastMove": "c7a6",
+  "moves": [
+   "c1c8"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0015",
+  "fen": "2q5/3b2pk/5p2/P6p/6PP/3p4/4r3/5K2 b - - 0 63",
+  "lastMove": "g3g4",
+  "moves": [
+   "c8c1"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0016",
+  "fen": "2R1Qr1k/6pp/7P/8/p7/PP6/2R2PP1/b5K1 w - - 0 39",
+  "lastMove": "a5a4",
+  "moves": [
+   "e8f8"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0017",
+  "fen": "2R1Qr1k/7p/6pP/8/p7/PP4P1/2R2P2/b5K1 w - - 0 40",
+  "lastMove": "g7g6",
+  "moves": [
+   "e8f8"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0018",
+  "fen": "2R2Q2/1R6/8/k3p3/1p2P3/8/p2PK2P/B7 w - - 1 60",
+  "lastMove": "a4a5",
+  "moves": [
+   "c8a8"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0019",
+  "fen": "2R2r1k/6pp/4Q2P/p7/8/PP6/2R2PP1/b5K1 w - - 1 38",
+  "lastMove": "g8h8",
+  "moves": [
+   "c8f8"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0020",
+  "fen": "2r5/5QB1/7p/p4R2/P6k/8/6PP/6K1 w - - 4 38",
+  "lastMove": "g5h4",
+  "moves": [
+   "f7h5"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0021",
+  "fen": "3br1k1/2p2p2/p1p4q/8/8/1RQ2b2/P1PP1P2/2N3K1 b - - 7 29",
+  "lastMove": "d3c1",
+  "moves": [
+   "e8e1"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0022",
+  "fen": "3k4/2r4p/P6P/2P3p1/8/8/5rp1/3K4 b - - 0 42",
+  "lastMove": "a5a6",
+  "moves": [
+   "g2g1q"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "promotion",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0023",
+  "fen": "3k4/3n4/1p6/1P1b1P1P/3N4/2q5/5K2/1r6 b - - 2 47",
+  "lastMove": "f3d4",
+  "moves": [
+   "c3e1"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0024",
+  "fen": "3k4/R6R/3p2p1/3Np1P1/4P2p/1rP5/5PP1/3K4 w - - 0 40",
+  "lastMove": "b8b3",
+  "moves": [
+   "h7h8"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0025",
+  "fen": "3r2k1/1p3pp1/p7/8/Q7/b3q2P/P2rnP2/R4R1K b - - 5 28",
+  "lastMove": "g1h1",
+  "moves": [
+   "e3h3"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0026",
+  "fen": "4B3/rN5p/np6/4PN2/6kP/4P3/Pp4P1/5RK1 w - - 3 33",
+  "lastMove": "h5g4",
+  "moves": [
+   "f1f4"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0027",
+  "fen": "4k3/6R1/3KN3/8/8/8/8/8 w - - 7 78",
+  "lastMove": "f8e8",
+  "moves": [
+   "g7e7"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0028",
+  "fen": "4k3/8/4K3/6Q1/6P1/8/8/8 w - - 15 74",
+  "lastMove": "f8e8",
+  "moves": [
+   "g5e7"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0029",
+  "fen": "4k3/p2q4/8/p1K5/P7/4r3/8/8 b - - 11 78",
+  "lastMove": "c6c5",
+  "moves": [
+   "e3c3"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0030",
+  "fen": "4r1k1/5ppp/8/2P5/1p6/8/3pq3/2R3K1 b - - 5 52",
+  "lastMove": "f1c1",
+  "moves": [
+   "d2c1q"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "promotion",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0031",
+  "fen": "4r3/3k1pp1/p7/P1p5/2P5/2P5/6rp/2K5 b - - 3 44",
+  "lastMove": "d1c1",
+  "moves": [
+   "h2h1q"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "promotion",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0032",
+  "fen": "4rk2/2R4Q/p7/1p1P3p/1P1b1n1P/5Pn1/P5PK/8 w - - 4 41",
+  "lastMove": "g8f8",
+  "moves": [
+   "c7f7"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0033",
+  "fen": "5k2/1p6/p3R1p1/1p1p1p2/5q2/1P6/P4r1P/6K1 b - - 3 38",
+  "lastMove": "e7e6",
+  "moves": [
+   "f4h2"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0034",
+  "fen": "5k2/1R6/7p/2R4P/8/5K2/8/r7 w - - 3 56",
+  "lastMove": "a2a1",
+  "moves": [
+   "c5c8"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0035",
+  "fen": "5k2/8/5K2/8/3Q2P1/8/8/8 w - - 9 71",
+  "lastMove": "e8f8",
+  "moves": [
+   "d4d8"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0036",
+  "fen": "5k2/P1Q5/5p2/2N3pp/3Pp2P/8/3K2P1/8 w - - 0 47",
+  "lastMove": "e5e4",
+  "moves": [
+   "a7a8q"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "promotion",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0037",
+  "fen": "5k2/R2R4/3p1Np1/4p1P1/1r2P2p/2P5/2K2PP1/8 w - - 6 43",
+  "lastMove": "e8f8",
+  "moves": [
+   "d7d8"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0038",
+  "fen": "5r2/R4p1k/1p1p3p/2p2bp1/2P5/1PK3R1/5q2/2B5 b - - 1 43",
+  "lastMove": "b2c3",
+  "moves": [
+   "f2d4"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0039",
+  "fen": "5rk1/1p1P2pp/p3r3/8/3b4/1P4Pq/5Q2/6K1 b - - 7 48",
+  "lastMove": "d2f2",
+  "moves": [
+   "d4f2"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0040",
+  "fen": "6k1/4bp1p/p7/1p2P1pP/6q1/P7/3r4/7K b - - 5 41",
+  "lastMove": "h2h1",
+  "moves": [
+   "g4g2"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0041",
+  "fen": "6k1/p4pp1/1p4r1/4P2p/3P1n2/P4P2/6QK/4q3 b - - 2 39",
+  "lastMove": "g1h2",
+  "moves": [
+   "g6g2"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0042",
+  "fen": "6k1/ppp2ppp/8/4r3/P5KP/6P1/P7/5q2 b - - 3 37",
+  "lastMove": "h3g4",
+  "moves": [
+   "f1f5"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0043",
+  "fen": "6Q1/8/3bR1pk/p6p/2p2q2/2P5/PP3PP1/R5K1 w - - 0 32",
+  "lastMove": "g7g6",
+  "moves": [
+   "g8g6"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0044",
+  "fen": "6Q1/8/5Q2/5P1k/8/8/1P2nR2/R4K2 w - - 1 44",
+  "lastMove": "f4e2",
+  "moves": [
+   "g8g6"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0045",
+  "fen": "6R1/2r4k/8/2P3Q1/p4p2/P6P/6PK/8 w - - 0 60",
+  "lastMove": "f5f4",
+  "moves": [
+   "g5g6"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0046",
+  "fen": "7k/1p2np2/p5p1/2pr4/3p1P2/PP4r1/4q3/3R3K b - - 2 33",
+  "lastMove": "g1h1",
+  "moves": [
+   "e2g2"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0047",
+  "fen": "7k/1p3np1/1p1q3p/3p1P1P/6nK/8/P5P1/3q4 b - - 2 45",
+  "lastMove": "g3h4",
+  "moves": [
+   "d6h2"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0048",
+  "fen": "7k/3n3B/p3p3/2b1p1q1/PpPp4/1P4PK/3N1r2/3R4 b - - 1 35",
+  "lastMove": "g2h3",
+  "moves": [
+   "g5h5"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0049",
+  "fen": "7k/8/6Q1/5p2/P1p1pNpp/2R5/5KPP/3R4 w - - 0 40",
+  "lastMove": "g5g4",
+  "moves": [
+   "d1d8"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0050",
+  "fen": "7k/8/6Q1/5p2/P1p2Np1/2R1p2p/6PP/3R3K w - - 0 42",
+  "lastMove": "h4h3",
+  "moves": [
+   "d1d8"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0051",
+  "fen": "7k/8/6Q1/5p2/P1p2Npp/2R1p3/6PP/3R2K1 w - - 0 41",
+  "lastMove": "e4e3",
+  "moves": [
+   "d1d8"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0052",
+  "fen": "7Q/5R2/2k5/4R1K1/8/8/8/8 w - - 3 74",
+  "lastMove": "d7c6",
+  "moves": [
+   "h8f6"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0053",
+  "fen": "7Q/p6B/1p5k/2p5/2b1N1p1/5PK1/P6P/8 w - - 0 56",
+  "lastMove": "g5g4",
+  "moves": [
+   "h7f5"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0054",
+  "fen": "8/1p2Rpkp/p5p1/1p1p1p1P/3q1P2/1P6/P1r4P/4RK2 b - - 2 33",
+  "lastMove": "g2f1",
+  "moves": [
+   "d4f2"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0055",
+  "fen": "8/1p3k2/p3R1p1/1p3p2/P2p1q2/1P6/5r1P/6K1 b - - 0 41",
+  "lastMove": "a2a4",
+  "moves": [
+   "f4h2"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0056",
+  "fen": "8/3b2pk/5p2/P1q4p/7P/3p2P1/4r3/5K2 b - - 2 62",
+  "lastMove": "g2f1",
+  "moves": [
+   "c5c1"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0057",
+  "fen": "8/3k4/3p4/2p1p1PB/4P1PP/1P1P4/qr6/n4K2 b - - 2 34",
+  "lastMove": "e1f1",
+  "moves": [
+   "a2b1"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0058",
+  "fen": "8/3Q4/8/8/P2B1kP1/1P3P1p/2P4P/2K5 w - - 4 59",
+  "lastMove": "e5f4",
+  "moves": [
+   "d7f5"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0059",
+  "fen": "8/3r4/1p2p2p/8/1P1B1k2/4n1p1/5p2/7K b - - 1 60",
+  "lastMove": "g1h1",
+  "moves": [
+   "f2f1q"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "promotion",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0060",
+  "fen": "8/3rkp2/5n2/1p3p1p/7P/2P5/6r1/1K6 b - - 8 38",
+  "lastMove": "a2b1",
+  "moves": [
+   "d7d1"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0061",
+  "fen": "8/4R3/pp3Bk1/3p2p1/1P4Qp/7P/5PP1/6K1 w - - 2 49",
+  "lastMove": "h6g6",
+  "moves": [
+   "g4g5"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0062",
+  "fen": "8/5k2/5p1p/1p2pK2/2q5/r7/8/8 b - - 5 59",
+  "lastMove": "e4f5",
+  "moves": [
+   "c4f4"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0063",
+  "fen": "8/5kpp/b6P/P2n1p2/8/4b2K/5q2/8 b - - 3 46",
+  "lastMove": "g2h3",
+  "moves": [
+   "a6f1"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0064",
+  "fen": "8/5p1k/p3pp1p/P7/2p1bn1P/1P3P2/2p3r1/3R1K2 b - - 0 34",
+  "lastMove": "a1d1",
+  "moves": [
+   "c2d1q"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "promotion",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0065",
+  "fen": "8/5p2/2q2k1p/K4P2/8/1r6/8/8 b - - 0 53",
+  "lastMove": "a6a5",
+  "moves": [
+   "c6a8"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0066",
+  "fen": "8/5p2/5k1p/5P2/K7/1rq5/8/8 b - - 2 54",
+  "lastMove": "a5a4",
+  "moves": [
+   "c3b4"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0067",
+  "fen": "8/5pk1/6p1/8/5P1P/4q1p1/5R2/5K2 b - - 1 64",
+  "lastMove": "g1f1",
+  "moves": [
+   "e3f2"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0068",
+  "fen": "8/5Q2/P6k/7P/8/6P1/5b2/5K2 w - - 0 45",
+  "lastMove": "a7f2",
+  "moves": [
+   "f7g6"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0069",
+  "fen": "8/5R2/3k4/4R1K1/8/8/8/7Q w - - 5 75",
+  "lastMove": "c6d6",
+  "moves": [
+   "h1d5"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0070",
+  "fen": "8/8/3Q4/8/1R3BK1/8/2k5/8 w - - 7 80",
+  "lastMove": "c3c2",
+  "moves": [
+   "d6d2"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0071",
+  "fen": "8/8/5k2/7p/1P6/5pP1/4q3/6K1 b - - 0 49",
+  "lastMove": "b3b4",
+  "moves": [
+   "e2g2"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0072",
+  "fen": "8/8/6Pk/2p2P2/1n5P/2K5/4q3/8 b - - 6 64",
+  "lastMove": "b2c3",
+  "moves": [
+   "e2c2"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0073",
+  "fen": "8/8/8/2k4p/8/5p2/q7/4K3 b - - 3 80",
+  "lastMove": "f1e1",
+  "moves": [
+   "a2e2"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0074",
+  "fen": "8/8/8/3k3n/3b4/7P/4q3/7K b - - 11 72",
+  "lastMove": "g2h1",
+  "moves": [
+   "h5g3"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0075",
+  "fen": "8/8/8/5Q2/P2B2P1/1P5p/2P4P/2K1k3 w - - 4 62",
+  "lastMove": "e2e1",
+  "moves": [
+   "f5f2"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0076",
+  "fen": "8/8/8/6r1/8/3k1K2/8/6q1 b - - 3 73",
+  "lastMove": "f2f3",
+  "moves": [
+   "g5f5"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0077",
+  "fen": "8/8/8/8/2k5/K1p5/8/6r1 b - - 5 75",
+  "lastMove": "a2a3",
+  "moves": [
+   "g1a1"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0078",
+  "fen": "8/8/8/p7/P5Rp/5p2/5K2/7k w - - 10 63",
+  "lastMove": "h2h1",
+  "moves": [
+   "g4h4"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0079",
+  "fen": "8/8/pp3Bpk/3p4/1P4Qp/7P/5PP1/4R1K1 w - - 0 47",
+  "lastMove": "b7b6",
+  "moves": [
+   "g4h4"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0080",
+  "fen": "8/p1k5/5pp1/2p2PP1/P6r/3p1P2/3r4/K7 b - - 0 42",
+  "lastMove": "f2f3",
+  "moves": [
+   "h4h1"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0081",
+  "fen": "B5k1/4Q3/7p/1p4p1/2b5/P6P/1P1R1K2/4R3 w - - 7 48",
+  "lastMove": "f8g8",
+  "moves": [
+   "d2d8"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0082",
+  "fen": "b6R/5Q2/B3p3/1p4kp/p3P3/1P3PP1/P6P/7K w - - 0 36",
+  "lastMove": "a5a4",
+  "moves": [
+   "h8h5"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0083",
+  "fen": "b6R/5Q2/B3p3/pp4kp/4P3/1P3P2/P5PP/7K w - - 2 35",
+  "lastMove": "h6g5",
+  "moves": [
+   "h8h5"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0084",
+  "fen": "K3k3/p5r1/8/p7/P7/3q4/8/8 b - - 17 81",
+  "lastMove": "b7a8",
+  "moves": [
+   "d3d8"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0085",
+  "fen": "r1b2b1r/1pQ4p/p3knB1/8/5B2/8/PPPN1PPP/R3K1NR w KQ - 3 19",
+  "lastMove": "d7e6",
+  "moves": [
+   "c7f7"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0086",
+  "fen": "r1r3k1/5ppp/3p4/pp1b2RP/q3P3/3B3R/1P1N1PP1/1K6 b - - 1 28",
+  "lastMove": "h1h3",
+  "moves": [
+   "a4a2"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0087",
+  "fen": "r3kr2/1p3p2/p4Qp1/2Bp3p/8/1P1B4/P1P2PPP/2K5 w - - 4 26",
+  "lastMove": "d8e8",
+  "moves": [
+   "f6e7"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0088",
+  "fen": "r5k1/pp3p1p/5n1p/2P4b/8/NB3n2/PP1r3P/R4R1K b - - 1 18",
+  "lastMove": "g1h1",
+  "moves": [
+   "d2h2"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0089",
+  "fen": "R7/1p2k3/2p4p/2P5/1pQ4n/4P2B/P4K1P/8 w - - 0 39",
+  "lastMove": "a5b4",
+  "moves": [
+   "c4e6"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0090",
+  "fen": "r7/6R1/1p3k1P/1Nn1b3/P5Q1/1P2P3/1B6/1K1R4 w - - 7 39",
+  "lastMove": "f5f6",
+  "moves": [
+   "g4g6"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0091",
+  "fen": "R7/7k/4p1pp/5p2/7P/6K1/5P2/1R6 w - - 0 43",
+  "lastMove": "g7g6",
+  "moves": [
+   "b1b7"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0092",
+  "fen": "R7/8/1krQ4/pp1pNpp1/P7/3P4/1P3PB1/R3RK2 w - - 4 37",
+  "lastMove": "c7c6",
+  "moves": [
+   "d6c6"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0093",
+  "fen": "Rb3k2/4R3/p1N3pp/5p2/8/1p4P1/1P3PK1/8 w - - 2 37",
+  "lastMove": "c7b8",
+  "moves": [
+   "a8b8"
+  ],
+  "rating": 700,
+  "themes": [
+   "mateIn1",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0094",
+  "fen": "1k1r1b1r/ppq3pp/7N/2pb2N1/P5B1/2QP4/1P2nPPP/R1B2RK1 w - - 3 18",
+  "lastMove": "d4e2",
+  "moves": [
+   "g4e2"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0095",
+  "fen": "1k1r4/1p6/2r1p2p/p4pp1/1R4P1/5K2/PP2BP1P/7R b - - 1 28",
+  "lastMove": "b5b4",
+  "moves": [
+   "a5b4"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0096",
+  "fen": "1k1r4/1p6/2r1p2p/p5p1/1R4p1/5K2/PP2BP1P/7R w - - 0 29",
+  "lastMove": "f5g4",
+  "moves": [
+   "b4g4"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0097",
+  "fen": "1k1r4/ppq5/5b1p/1N1prp2/2P1n1P1/PQ1R3P/1P6/1K1R4 w - - 1 34",
+  "lastMove": "c6c7",
+  "moves": [
+   "b5c7"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0098",
+  "fen": "1q2k1nr/pb1Qp1bp/p5p1/2P2p2/4P3/2N4P/PPP1NPP1/R3K2R b KQk - 0 12",
+  "lastMove": "d2d7",
+  "moves": [
+   "e8d7"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0099",
+  "fen": "1r1qkb1r/1p1n1ppp/pn2b3/Q1p1p1N1/8/2NP2P1/PP2PPBP/R1B1K2R w KQk - 0 12",
+  "lastMove": "a7a6",
+  "moves": [
+   "g5e6"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0100",
+  "fen": "1r3rk1/1pq1bppp/p3p3/8/P1B1P3/4PnQP/1B4P1/R4R1K b - - 6 22",
+  "lastMove": "g1h1",
+  "moves": [
+   "c7g3"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0101",
+  "fen": "1rb1k2r/2qp2p1/4p2p/ppn1P3/3N1QpP/P6R/1PP2P2/3RKB2 b k - 1 21",
+  "lastMove": "f3d4",
+  "moves": [
+   "g4h3"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0102",
+  "fen": "1rb1k2r/3n2pQ/3P1b2/p3p3/Pn6/4B3/1P2RPPP/3R2K1 b - - 0 24",
+  "lastMove": "f5h7",
+  "moves": [
+   "h8h7"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0103",
+  "fen": "1rb2rk1/3nqppp/3b4/pB1pP3/Np4n1/P3PN2/1P2QPPP/R1B2RK1 w - - 1 17",
+  "lastMove": "f6g4",
+  "moves": [
+   "e5d6"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0104",
+  "fen": "2b4k/5q2/1pnbP3/p2p1Q2/P2P1P2/1PP3P1/1B6/7K w - - 1 33",
+  "lastMove": "e8f7",
+  "moves": [
+   "f5f7"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0105",
+  "fen": "2k1r3/p2r1pbN/2p5/2P5/5B2/2P5/PPK2PPR/8 b - - 4 23",
+  "lastMove": "h5h2",
+  "moves": [
+   "e8e2"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0106",
+  "fen": "2k4r/1bpr1p1p/1p1bpp2/3p1n2/qP1P2PP/4PQ2/N2N1P2/R3KB1R w KQ - 1 20",
+  "lastMove": "d8d7",
+  "moves": [
+   "g4f5"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0107",
+  "fen": "2kr4/pp5p/2q2n1b/3prpp1/5N2/PQN1P3/1PPR2PP/1K5R b - - 1 26",
+  "lastMove": "a2b3",
+  "moves": [
+   "g5f4"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0108",
+  "fen": "2krb2r/pp2qppp/4nP2/2p5/P1B5/8/1P3PPP/R1BQ1RK1 w - - 1 17",
+  "lastMove": "d7e8",
+  "moves": [
+   "f6e7"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0109",
+  "fen": "2r1kr2/pp1b1p1p/8/3p4/1q6/2QBP3/PP3PPP/3RK2R b K - 4 17",
+  "lastMove": "g7c3",
+  "moves": [
+   "c8c3"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0110",
+  "fen": "2r2rk1/pp3ppp/4pn2/8/1qpN4/2N1P3/1PQB1PbP/R3K2R b KQ - 1 17",
+  "lastMove": "c1d2",
+  "moves": [
+   "g2h1"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0111",
+  "fen": "2rqk2r/pp1n3p/4pp2/3pp3/7P/P3Q3/1PP1PPP1/R3KB1R b KQk - 1 14",
+  "lastMove": "c3e3",
+  "moves": [
+   "c8c2"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0112",
+  "fen": "3kr3/1p3ppp/r2b1n2/p1qp2Q1/8/P1P2N2/1P1N1PPP/R4RK1 w - - 5 18",
+  "lastMove": "a8a6",
+  "moves": [
+   "g5g7"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0113",
+  "fen": "3nk2r/pp2bppp/1q6/1b1pPp2/1P1P4/P1r2N2/3B1PPP/R2QR1K1 w k - 0 16",
+  "lastMove": "c8c3",
+  "moves": [
+   "d2c3"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0114",
+  "fen": "3q1rk1/3pB1pp/1p2p3/p2P1p2/P7/1P2b1Q1/5RPP/6K1 w - - 0 28",
+  "lastMove": "d4e3",
+  "moves": [
+   "e7d8"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0115",
+  "fen": "3r2k1/1p3pp1/3P4/2qQ4/P4B2/P6P/5RP1/6K1 b - - 2 32",
+  "lastMove": "d3d5",
+  "moves": [
+   "c5d5"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0116",
+  "fen": "3r2k1/8/3N2p1/2P5/p5p1/1PR3r1/8/3K4 w - - 0 44",
+  "lastMove": "g2g3",
+  "moves": [
+   "c3g3"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0117",
+  "fen": "3r3k/1pP1r1p1/5p1p/B1P2b1P/P7/8/5K2/8 w - - 0 45",
+  "lastMove": "c8d8",
+  "moves": [
+   "c7d8q"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "promotion",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0118",
+  "fen": "3r3k/5pp1/N1n4p/4p3/2p1P3/r1P4P/P4PP1/RR4K1 b - - 2 28",
+  "lastMove": "c7a6",
+  "moves": [
+   "a3a6"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0119",
+  "fen": "3r4/ppk2r1R/1R1p1pp1/2p5/4PB2/P1P2P2/6P1/4Kb2 b - - 1 27",
+  "lastMove": "h6h7",
+  "moves": [
+   "f7h7"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0120",
+  "fen": "3r4/ppk3rR/1n1pbpp1/2p5/2P1PB2/P1P2P2/6P1/1R2KB2 b - - 9 24",
+  "lastMove": "h6h7",
+  "moves": [
+   "g7h7"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0121",
+  "fen": "4B3/5p2/2r4p/6pP/5kP1/5P2/6K1/8 w - - 1 66",
+  "lastMove": "c3c6",
+  "moves": [
+   "e8c6"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "endgame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0122",
+  "fen": "4B3/8/4b1pk/p2n3p/P6P/8/8/2r2RK1 w - - 1 44",
+  "lastMove": "c8c1",
+  "moves": [
+   "f1c1"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0123",
+  "fen": "4k1r1/4bp2/2p1p2p/p4Pp1/8/4n3/PPPNK1P1/R2R4 w - - 1 25",
+  "lastMove": "g4e3",
+  "moves": [
+   "e2e3"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0124",
+  "fen": "4k2r/p1p1bppp/3r3q/1p3b2/3P3P/P2p2P1/1BPQ1P2/2KR1BR1 b k - 1 19",
+  "lastMove": "h1g1",
+  "moves": [
+   "d3c2"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0125",
+  "fen": "4kb1r/5ppp/r1ppbR2/4P3/4P3/8/PPP3PP/RNB4K b k - 0 14",
+  "lastMove": "f1f6",
+  "moves": [
+   "g7f6"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0126",
+  "fen": "4n3/8/8/7p/5k1K/8/4R3/8 w - - 8 72",
+  "lastMove": "g7e8",
+  "moves": [
+   "e2e8"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "endgame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0127",
+  "fen": "4r1k1/p3qpb1/1p4p1/4p2p/1BPrB3/1P1p2P1/P4P2/R2Q2K1 w - - 1 31",
+  "lastMove": "g5e7",
+  "moves": [
+   "b4e7"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0128",
+  "fen": "4r2k/ppp2ppp/8/2P4q/3PrnP1/P3PK2/1B3P2/1RQ3R1 w - - 1 25",
+  "lastMove": "g8h8",
+  "moves": [
+   "g4h5"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0129",
+  "fen": "4rk2/p2p4/1p4p1/3p3B/P1P4P/1PNK3R/5r2/8 w - - 0 31",
+  "lastMove": "g7g6",
+  "moves": [
+   "h5g6"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0130",
+  "fen": "5b1r/3k1p1p/2ppbP2/8/r3P3/2N1B1P1/PPP4P/R6K w - - 5 19",
+  "lastMove": "a6a4",
+  "moves": [
+   "c3a4"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0131",
+  "fen": "5bk1/5p1p/3np1pP/2Q3P1/5P2/1r1BPK2/8/8 b - - 24 55",
+  "lastMove": "e2f3",
+  "moves": [
+   "b3d3"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0132",
+  "fen": "5knr/2r5/4p3/p2B1p2/6p1/1R1n4/PPP2PP1/R1B3K1 w - - 1 31",
+  "lastMove": "c5d3",
+  "moves": [
+   "b3b8"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0133",
+  "fen": "5r2/R1n3k1/2pp2qp/1P3n2/7P/5PP1/4QK2/2B5 w - - 3 47",
+  "lastMove": "d5c7",
+  "moves": [
+   "a7c7"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0134",
+  "fen": "6k1/1b3pp1/p4b2/N5p1/3p2P1/P2B3P/1P3K2/8 w - - 2 30",
+  "lastMove": "c8b7",
+  "moves": [
+   "a5b7"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "endgame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0135",
+  "fen": "6k1/1p3p1p/p3N1r1/P2BP3/1P6/2qR4/4KP2/8 w - - 2 29",
+  "lastMove": "f8g8",
+  "moves": [
+   "d3c3"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0136",
+  "fen": "6k1/1pBr2p1/P4p1p/2P4P/6b1/8/3B1K2/8 w - - 1 50",
+  "lastMove": "e7d7",
+  "moves": [
+   "a6b7"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "endgame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0137",
+  "fen": "6k1/6p1/rR1n1p1p/4p3/4P3/2N3PP/P4P2/5K2 b - - 10 42",
+  "lastMove": "b4b6",
+  "moves": [
+   "a6b6"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0138",
+  "fen": "6r1/p3k3/2p1p3/q4r2/Q4N1p/7P/PPP2PP1/1R3K2 b - - 0 29",
+  "lastMove": "d3f4",
+  "moves": [
+   "a5a4"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0139",
+  "fen": "7k/1q3ppP/3P4/1B2B3/7r/Pp5Q/7K/1R6 b - - 1 38",
+  "lastMove": "f5h3",
+  "moves": [
+   "h4h3"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0140",
+  "fen": "7r/1p2b2p/n1r2pk1/1N2p1p1/1P2Pn1P/P3BN1b/5PPK/R2R4 w - - 1 25",
+  "lastMove": "e6h3",
+  "moves": [
+   "g2h3"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0141",
+  "fen": "7r/2p3pp/p2kp3/P1R5/4P1P1/R4P2/1rP1K1P1/8 b - - 6 31",
+  "lastMove": "a1a3",
+  "moves": [
+   "d6c5"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0142",
+  "fen": "7r/6p1/kp2bpN1/2p1p2p/4P1P1/1PN1B2P/2P1K3/8 w - - 0 30",
+  "lastMove": "c7c5",
+  "moves": [
+   "g6h8"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0143",
+  "fen": "7R/8/2kb4/5P1P/2P1p1r1/2K5/8/8 b - - 1 53",
+  "lastMove": "d3c3",
+  "moves": [
+   "d6e5"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "endgame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0144",
+  "fen": "8/1P4k1/8/p3p2p/2P1Pp2/7P/1P5K/6q1 w - - 1 46",
+  "lastMove": "f1g1",
+  "moves": [
+   "h2g1"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "endgame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0145",
+  "fen": "8/1q1k1p1p/2p5/R2p2Q1/3Pn1P1/4PK2/5P1P/8 b - - 2 32",
+  "lastMove": "a1a5",
+  "moves": [
+   "e4g5"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0146",
+  "fen": "8/1R5p/n2Nn1k1/2r1p3/PP2Pb2/7P/5PK1/8 w - - 4 35",
+  "lastMove": "c6c5",
+  "moves": [
+   "b4c5"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0147",
+  "fen": "8/2r1kppp/1p2b3/p3p3/P6P/3B1P2/5NK1/1R6 w - - 9 31",
+  "lastMove": "c3c7",
+  "moves": [
+   "b1b6"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0148",
+  "fen": "8/6k1/5p2/p3r1Qp/1n2P1pP/1P4P1/3R3K/8 b - - 6 45",
+  "lastMove": "e3g5",
+  "moves": [
+   "f6g5"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0149",
+  "fen": "8/8/6pk/8/2p5/Pr3B2/5PP1/q3Q1K1 w - - 3 48",
+  "lastMove": "d3b3",
+  "moves": [
+   "e1a1"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0150",
+  "fen": "8/8/8/6p1/4Bk1p/1n5P/6K1/8 b - - 2 62",
+  "lastMove": "g6e4",
+  "moves": [
+   "f4e4"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "endgame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0151",
+  "fen": "8/kp6/3Q4/6P1/8/4K3/r7/3r4 w - - 8 80",
+  "lastMove": "a1d1",
+  "moves": [
+   "d6d1"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0152",
+  "fen": "8/p2rrp2/1Pb2Pkp/2pR4/2P1P1P1/2K5/1P2B2P/8 w - - 3 33",
+  "lastMove": "e8e7",
+  "moves": [
+   "f6e7"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0153",
+  "fen": "8/p5pk/2p3q1/r3bp1p/QnP1pB1P/6P1/1P2PPB1/3R2K1 b - - 1 31",
+  "lastMove": "c1f4",
+  "moves": [
+   "a5a4"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0154",
+  "fen": "kr6/1p3p2/pB6/6np/4r3/1PR4P/P5R1/5K2 w - - 0 35",
+  "lastMove": "h6h5",
+  "moves": [
+   "g2g5"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0155",
+  "fen": "Q6r/2q1kp1p/n1pn4/3p2p1/1P1P4/P1R1P3/5PPP/4K1R1 b - - 1 20",
+  "lastMove": "h1g1",
+  "moves": [
+   "h8a8"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0156",
+  "fen": "r1b1k1nr/1p3p1p/p5p1/1p2p3/3qP3/P2P1PP1/5Q1P/R1B2RKB b - - 1 22",
+  "lastMove": "b2f2",
+  "moves": [
+   "d4a1"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0157",
+  "fen": "r1b1k2r/1p2bppp/p1n2n2/3pp3/8/2NBPPB1/q1PQN1PP/1R2K2R w Kkq - 0 12",
+  "lastMove": "b2a2",
+  "moves": [
+   "c3a2"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0158",
+  "fen": "r1b1k2r/4b3/p2q3p/1Q6/3p4/6P1/PPP2PBP/R3R1K1 b kq - 0 18",
+  "lastMove": "e5b5",
+  "moves": [
+   "a6b5"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0159",
+  "fen": "r1b1kb1r/1p4p1/p1p1pp2/P1Pp3p/1PBPn1Nq/4P3/R4PPP/1NBQ1RK1 b kq - 1 14",
+  "lastMove": "d3c4",
+  "moves": [
+   "h5g4"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0160",
+  "fen": "r1b1kbnr/pp1q1ppp/2B1p3/2pp4/8/1P2PP2/P1PP2PP/RNBQK1NR w KQkq - 1 6",
+  "lastMove": "d8d7",
+  "moves": [
+   "c6d7"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0161",
+  "fen": "r1b1qrk1/1p4p1/p1n4p/3p4/3b1P1P/PP2B1P1/3Q2B1/2R1R1K1 b - - 1 20",
+  "lastMove": "d1d2",
+  "moves": [
+   "d4e3"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0162",
+  "fen": "r1b1r1k1/ppp1q1bp/3p2pB/2P5/2P1n3/PQ5P/R5PN/1B2R1K1 b - - 1 22",
+  "lastMove": "c2b3",
+  "moves": [
+   "g7d4"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0163",
+  "fen": "r1b2rk1/p1p2ppp/2p1q3/2b4Q/B1p1pB2/8/PPP2PPP/R4RK1 w - - 4 17",
+  "lastMove": "e7c5",
+  "moves": [
+   "h5c5"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0164",
+  "fen": "r1b2rk1/p1p3pp/2p1qp2/2b4Q/B1p1pB2/2P5/PP3PPP/R4RK1 w - - 0 18",
+  "lastMove": "f7f6",
+  "moves": [
+   "h5c5"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0165",
+  "fen": "r1bnk2r/5ppp/p3pn2/1pb5/2B5/2N1PN2/PP3PPP/R1B2R1K b kq - 1 11",
+  "lastMove": "g1h1",
+  "moves": [
+   "b5c4"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0166",
+  "fen": "r1bq1rk1/1pp2ppp/p1n1p3/3pP3/1b1Pn1P1/1PN2N2/PBP1QP1P/2KR1B1R w - - 1 11",
+  "lastMove": "f6e4",
+  "moves": [
+   "c3e4"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0167",
+  "fen": "r1bq1rk1/ppp1nppp/B7/3p4/3PP3/2P1B3/P1P2PPP/R2Q1RK1 b - - 1 12",
+  "lastMove": "c4a6",
+  "moves": [
+   "b7a6"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0168",
+  "fen": "r1bq1rk1/ppp2ppp/B5n1/3p4/3PP3/2P1BP2/P1P3PP/R2Q1RK1 b - - 0 13",
+  "lastMove": "f2f3",
+  "moves": [
+   "b7a6"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0169",
+  "fen": "r1bqk1nr/pp3pbp/2npp1p1/6B1/2BpP3/2P2N2/PP3PPP/RN1Q1RK1 w kq - 0 8",
+  "lastMove": "d7d6",
+  "moves": [
+   "g5d8"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0170",
+  "fen": "r1bqk1nr/ppp1bppp/2n5/3pQ3/8/2N1P3/PPPP1PPP/R1B1KBNR w KQkq - 1 5",
+  "lastMove": "b8c6",
+  "moves": [
+   "e5d5"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0171",
+  "fen": "r1bqk2r/pp1pbppp/2n2n2/4p3/3pP3/2NB1N2/PPP2PPP/R1BQ1RK1 b kq - 3 8",
+  "lastMove": "b1c3",
+  "moves": [
+   "d4c3"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0172",
+  "fen": "r1bqk2r/pp2bppp/2n1p3/2B5/2PN2n1/P4N2/1P2BPP1/R2Q1R1K b kq - 0 15",
+  "lastMove": "b5d4",
+  "moves": [
+   "e7c5"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0173",
+  "fen": "r1bqk2r/pp2bppp/2n2n2/1Pppp3/3P4/4P3/P1PNBPPP/RNBQK2R w KQkq - 1 8",
+  "lastMove": "f8e7",
+  "moves": [
+   "b5c6"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0174",
+  "fen": "r1bqk2r/pp3ppp/2n1pn2/3p4/1b6/P3P3/1PPN1PPP/R1BQKBNR w KQkq - 1 8",
+  "lastMove": "c5b4",
+  "moves": [
+   "a3b4"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0175",
+  "fen": "r1bqk2r/pppnbppp/4pn2/3pP1B1/3P4/2N5/PPP2PPP/R2QKBNR w KQkq - 1 6",
+  "lastMove": "b8d7",
+  "moves": [
+   "e5f6"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0176",
+  "fen": "r1bqk2r/pppp1ppp/4pn2/4n3/1bPP4/2N5/PP3PPP/R1BQKBNR w KQkq - 0 6",
+  "lastMove": "c6e5",
+  "moves": [
+   "d4e5"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0177",
+  "fen": "r1bqkb1r/pp3ppp/2n1pn2/2pp4/1P1P4/4P3/P1PNBPPP/RNBQK2R b KQkq - 0 6",
+  "lastMove": "b2b4",
+  "moves": [
+   "c5d4"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0178",
+  "fen": "r1bqkbnr/pppp1ppp/2n5/4p1N1/4P3/8/PPPP1PPP/RNBQKB1R b KQkq - 3 3",
+  "lastMove": "f3g5",
+  "moves": [
+   "d8g5"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0179",
+  "fen": "r1bqkbr1/ppp1pB1p/2n5/6B1/8/2nP1N1P/PPP2PP1/R2QK2R b KQq - 0 10",
+  "lastMove": "b3f7",
+  "moves": [
+   "e8f7"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0180",
+  "fen": "r1q1kb1r/1bNppppp/np3n2/p2P4/4PB2/8/PPP2PPP/R2QKBNR b KQkq - 0 7",
+  "lastMove": "b5c7",
+  "moves": [
+   "a6c7"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0181",
+  "fen": "r2q1rk1/1pp1b1pp/p2pb3/3Qn3/P3PB2/6N1/1PP1B1PP/R3K2R w KQ - 1 16",
+  "lastMove": "c8e6",
+  "moves": [
+   "d5e6"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0182",
+  "fen": "r2qkb1r/2p2ppp/pn6/4p3/P3b2N/1Q5P/1P1P1PP1/R1B1KB1R b KQkq - 1 15",
+  "lastMove": "f3h4",
+  "moves": [
+   "d8h4"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0183",
+  "fen": "r2qkbnr/pp1b1ppp/2n1p3/1Bpp2N1/2PP4/4P3/PP3PPP/RNBQK2R b KQkq - 1 6",
+  "lastMove": "f3g5",
+  "moves": [
+   "d8g5"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0184",
+  "fen": "r2r2k1/2p2pp1/p6p/2q1nP2/b1p5/4B1QP/2P3P1/1R3RK1 w - - 4 31",
+  "lastMove": "d5c5",
+  "moves": [
+   "e3c5"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0185",
+  "fen": "r3k1r1/ppbb1p2/4p3/1qp4p/2NP4/2P2B1P/PP3PP1/R2Q1RK1 b q - 6 19",
+  "lastMove": "e4f3",
+  "moves": [
+   "b5c4"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0186",
+  "fen": "r3k2r/3p1p2/4p1pp/pP2P1q1/1p2PP2/7R/1P1P1bP1/R2Q3K w kq - 3 25",
+  "lastMove": "d8g5",
+  "moves": [
+   "f4g5"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0187",
+  "fen": "r3k2r/pp1b1pp1/3ppn2/P7/2pq3p/4P2P/1PQN1PP1/R3KB1R w KQkq - 0 14",
+  "lastMove": "d5c4",
+  "moves": [
+   "e3d4"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0188",
+  "fen": "r3k3/4q2r/pn1p2p1/1ppP1P2/3bpP2/1PN1Q2P/PBP5/2KR2R1 w q - 1 23",
+  "lastMove": "g7d4",
+  "moves": [
+   "d1d4"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0189",
+  "fen": "r3kb1r/1bp3pp/p3pn2/N7/Pp2P3/2N4P/1PP2PP1/R1B1K2R b KQkq - 0 16",
+  "lastMove": "h2h3",
+  "moves": [
+   "b4c3"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0190",
+  "fen": "r3kb1r/1bpqn1p1/1pn1p2p/p3Pp2/1P1p3P/P2P1NP1/2PN1PB1/R1BQK1R1 b Qkq - 0 13",
+  "lastMove": "b2b4",
+  "moves": [
+   "a5b4"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0191",
+  "fen": "r3kb1r/ppp1ppp1/7p/5b2/1n1qP3/6B1/PP1N1PPP/R2QKB1R b KQkq - 1 10",
+  "lastMove": "h4g3",
+  "moves": [
+   "f5e4"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0192",
+  "fen": "r3nr2/p1R1q2k/3pp2P/8/1p2P3/5P2/PP4Q1/1K6 w - - 2 32",
+  "lastMove": "h4e7",
+  "moves": [
+   "c7e7"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0193",
+  "fen": "r3qrk1/1p4b1/3p3p/p1p1p1p1/2PnP1b1/1P2RPP1/PB1Q2BP/R3N2K w - - 0 31",
+  "lastMove": "a7a5",
+  "moves": [
+   "f3g4"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0194",
+  "fen": "r3r1k1/1pq1ppbn/2N1b1p1/p1p4p/2PPP2P/1P4P1/PB1Q1PB1/1R1R2K1 b - - 2 20",
+  "lastMove": "e5c6",
+  "moves": [
+   "b7c6"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0195",
+  "fen": "r3r1k1/p4ppp/bp2nn2/8/8/3BPN2/1P1B1PPP/2RR2K1 w - - 2 19",
+  "lastMove": "c8a6",
+  "moves": [
+   "d3a6"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0196",
+  "fen": "r4k2/p4p1p/1p6/4Q3/6P1/2PpBb2/P2K1P2/q7 w - - 1 34",
+  "lastMove": "e7f8",
+  "moves": [
+   "e3h6"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0197",
+  "fen": "r4r2/1ppn2pk/3PQp1p/p6P/3B4/2P3R1/PPq5/1b3BK1 w - - 3 29",
+  "lastMove": "g8h7",
+  "moves": [
+   "e6d7"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0198",
+  "fen": "r4rk1/1p4pp/5p2/p1nP4/PbQ5/B4N1P/4qPP1/R4RK1 w - - 5 21",
+  "lastMove": "e8e2",
+  "moves": [
+   "c4e2"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0199",
+  "fen": "r4rk1/4bppp/2R1pn2/1P1qN3/8/3BP3/5PPP/3Q1RK1 b - - 3 20",
+  "lastMove": "f3e5",
+  "moves": [
+   "d5e5"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0200",
+  "fen": "r4rk1/p4ppp/bp2nn2/8/8/4PN2/1P1B1PPP/2RR1BK1 w - - 4 20",
+  "lastMove": "e8f8",
+  "moves": [
+   "f1a6"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0201",
+  "fen": "r5k1/1p3n1p/1P6/p1Q1p1P1/N1Bp4/P4q1P/3B4/2R1K1b1 b - - 3 34",
+  "lastMove": "d1e1",
+  "moves": [
+   "g1f2"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0202",
+  "fen": "r5k1/1p3r1p/1q3pp1/p1QP4/P2N4/2R4P/5PPK/8 w - - 4 28",
+  "lastMove": "b4b6",
+  "moves": [
+   "c5b6"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0203",
+  "fen": "r5k1/1p3rpp/5p2/p1nP4/P2Qq3/R4N1P/5PPK/1R6 b - - 2 24",
+  "lastMove": "g1h2",
+  "moves": [
+   "e4b1"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0204",
+  "fen": "r5k1/2p2pp1/2r1R2q/p4P2/6Q1/2P4P/6P1/4R2K b - - 5 40",
+  "lastMove": "e4e6",
+  "moves": [
+   "f7e6"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0205",
+  "fen": "r6r/3k1p2/p2p3p/4p1p1/pP1pP1q1/3P1P2/2PQ3P/R4R1K w - - 0 21",
+  "lastMove": "b5a4",
+  "moves": [
+   "f3g4"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0206",
+  "fen": "r7/5kpp/p2R4/2n5/4nP2/4P2P/6P1/2R3K1 b - - 3 32",
+  "lastMove": "a1c1",
+  "moves": [
+   "e4d6"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0207",
+  "fen": "rn1qk2r/pb1pbpp1/1p2pn1p/2p1P3/3P4/2PB1N2/PP2QPPP/RNB1K2R w KQkq - 0 8",
+  "lastMove": "h7h6",
+  "moves": [
+   "e5f6"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0208",
+  "fen": "rn1qkbnr/pp2pp1p/2pp2p1/8/2PPP1b1/2N5/PP3PPP/R1BQKBNR w KQkq - 2 5",
+  "lastMove": "c8g4",
+  "moves": [
+   "d1g4"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0209",
+  "fen": "rn3rk1/1p1bbpp1/pq2p2n/3pP2p/3P3P/P4N2/1P2NPP1/1RBQKB1R w K - 1 12",
+  "lastMove": "e8g8",
+  "moves": [
+   "c1h6"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0210",
+  "fen": "rnb1k1nr/pppp1ppp/5q2/8/1b1P4/3BP3/PP1B1PPP/RN1QK1NR w KQkq - 3 7",
+  "lastMove": "d8f6",
+  "moves": [
+   "d2b4"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0211",
+  "fen": "rnb1kbnr/pp1qpppp/3p4/1Bp5/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 2 4",
+  "lastMove": "d8d7",
+  "moves": [
+   "b5d7"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0212",
+  "fen": "rnbqk1nr/1pppb1pp/4pp2/p7/3PP1Q1/3B4/PPP2PPP/RNB1K1NR w KQkq - 0 5",
+  "lastMove": "f7f6",
+  "moves": [
+   "g4g7"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0213",
+  "fen": "rnbqk2r/1p2ppbp/2p2np1/p7/2pPP3/3B1N1P/PP3PP1/RNBQ1RK1 b kq - 0 8",
+  "lastMove": "e3e4",
+  "moves": [
+   "c4d3"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0214",
+  "fen": "rnbqk2r/ppp2ppp/4pn2/8/1bpP4/5NP1/PP1QPPBP/RNB1K2R b KQkq - 3 6",
+  "lastMove": "d1d2",
+  "moves": [
+   "b4d2"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0215",
+  "fen": "rnbqkb1r/pp2pp1p/5np1/2pp4/3PP3/2N2N1P/PPP2PP1/R1BQKB1R w KQkq - 0 6",
+  "lastMove": "d6d5",
+  "moves": [
+   "d4c5"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0216",
+  "fen": "rnbqkb1r/pp2pppp/2p2n2/8/Q1Pp4/2N1PN2/PP1P1PPP/R1B1KB1R b KQkq - 0 5",
+  "lastMove": "e2e3",
+  "moves": [
+   "d4c3"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0217",
+  "fen": "rnbqkb1r/ppp2ppp/3p1n2/8/2PpP3/2N2N2/PP3PPP/R1BQKB1R b KQkq e3 0 5",
+  "lastMove": "e2e4",
+  "moves": [
+   "d4c3"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0218",
+  "fen": "rnbqkb1r/pppp1pp1/5B1p/8/2P5/2p5/PP2PPPP/R2QKBNR w KQkq - 0 6",
+  "lastMove": "d4c3",
+  "moves": [
+   "f6d8"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0219",
+  "fen": "rnbqkb1r/pppp1ppp/5n2/6B1/2Pp4/2N5/PP2PPPP/R2QKBNR b KQkq - 1 4",
+  "lastMove": "c1g5",
+  "moves": [
+   "d4c3"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0220",
+  "fen": "rnbqkbnr/1p2pppp/p2p4/1B6/4P3/P1p2N2/1P3PPP/RNBQK2R b KQkq - 1 6",
+  "lastMove": "f1b5",
+  "moves": [
+   "a6b5"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0221",
+  "fen": "rnbqkbnr/pppp1p1p/4p3/8/P2PP1p1/5N2/1PP2PPP/RNBQKB1R b KQkq - 0 4",
+  "lastMove": "a2a4",
+  "moves": [
+   "g4f3"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0222",
+  "fen": "rq3rk1/3P1p1p/6p1/6B1/3b4/5N2/Pp1QBPPP/3bR1K1 w - - 3 27",
+  "lastMove": "g7d4",
+  "moves": [
+   "d2d1"
+  ],
+  "rating": 920,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0223",
+  "fen": "3qr1k1/p1r2pp1/1p2bnn1/1B6/3Pp2p/P4P2/1B1Q1RPP/4R1KN b - - 1 22",
+  "lastMove": "d3b5",
+  "moves": [
+   "e6d7"
+  ],
+  "rating": 1100,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "quietMove"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0224",
+  "fen": "5rk1/1p3pp1/p1bq2Bp/8/7P/NQP1P3/PP4P1/R5K1 w - - 1 26",
+  "lastMove": "c7d6",
+  "moves": [
+   "g6f5"
+  ],
+  "rating": 1100,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "quietMove"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0225",
+  "fen": "r1b2rk1/ppp2ppp/2N1q3/8/B1p1pB1b/8/PPP2PPP/R2Q1RK1 w - - 1 14",
+  "lastMove": "e7h4",
+  "moves": [
+   "c6d4"
+  ],
+  "rating": 1100,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "quietMove"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0226",
+  "fen": "r1bqkb1r/ppp1pppp/5n2/n2P4/8/2N4P/PPPP1PP1/R1BQKBNR w KQkq - 1 5",
+  "lastMove": "c6a5",
+  "moves": [
+   "b2b4"
+  ],
+  "rating": 1100,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "quietMove"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0227",
+  "fen": "r3kb1r/1bp2ppp/p1q2n2/4N3/Pp2P3/2N4Q/1PP2PPP/R1B1K2R b KQkq - 2 12",
+  "lastMove": "d3h3",
+  "moves": [
+   "c6d6"
+  ],
+  "rating": 1100,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "quietMove"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0228",
+  "fen": "r3r1k1/ppp2ppp/7q/2P5/3Ppn2/P3P1K1/1B1N1PP1/1R1Q1R2 b - - 2 19",
+  "lastMove": "h2g3",
+  "moves": [
+   "e8e6"
+  ],
+  "rating": 1100,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "quietMove"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0229",
+  "fen": "rn2kq1r/p2b1ppp/1p2p3/2p4P/3P4/2PBPN2/P4PP1/R2QK2R w KQkq - 1 13",
+  "lastMove": "e7f8",
+  "moves": [
+   "f3e5"
+  ],
+  "rating": 1100,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "middlegame",
+   "quietMove"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0230",
+  "fen": "rnbqk2r/pp3pbp/2pp1np1/3P4/4pN2/1PN1P3/P1P1BPPP/R1BQK2R b KQkq - 2 8",
+  "lastMove": "f1e2",
+  "moves": [
+   "g6g5"
+  ],
+  "rating": 1100,
+  "themes": [
+   "advantage",
+   "oneMove",
+   "opening",
+   "quietMove"
+  ],
+  "nbMoves": 1,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0231",
+  "fen": "1r3rk1/1pq1bppp/p3p3/8/P1B1P3/4PnQP/1B4P1/R4RK1 w - - 5 22",
+  "lastMove": "e5f3",
+  "moves": [
+   "f1f3",
+   "c7g3",
+   "f3g3"
+  ],
+  "rating": 1180,
+  "themes": [
+   "advantage",
+   "short",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 2,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0232",
+  "fen": "1r6/3r1k2/4p1pp/2Qpq3/B1pR1p1P/2N2P2/PP6/2K5 w - - 3 39",
+  "lastMove": "d8d7",
+  "moves": [
+   "a4d7",
+   "e5e3",
+   "c1b1"
+  ],
+  "rating": 1180,
+  "themes": [
+   "advantage",
+   "short",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 2,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0233",
+  "fen": "2kr3r/ppp2pp1/4p2p/8/bb6/6B1/PP2KPPP/2R2B1R w - - 4 19",
+  "lastMove": "c6a4",
+  "moves": [
+   "c1c7",
+   "c8b8",
+   "c7c4"
+  ],
+  "rating": 1180,
+  "themes": [
+   "advantage",
+   "short",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 2,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0234",
+  "fen": "3R4/2k4p/1p2B1p1/p4p2/KP4P1/2q5/P6P/8 w - - 1 40",
+  "lastMove": "b8c7",
+  "moves": [
+   "d8c8",
+   "c7d6",
+   "c8c3"
+  ],
+  "rating": 1180,
+  "themes": [
+   "advantage",
+   "short",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 2,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0235",
+  "fen": "5bk1/4r3/p1r4p/5pp1/PQ6/2B3PP/1P3P2/6K1 b - - 1 35",
+  "lastMove": "b7b4",
+  "moves": [
+   "e7e1",
+   "c3e1",
+   "f8b4"
+  ],
+  "rating": 1180,
+  "themes": [
+   "advantage",
+   "short",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 2,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0236",
+  "fen": "5k2/2R1p2r/1r3pp1/p6p/Pn1RP1b1/3B4/1B3PP1/6K1 b - - 2 30",
+  "lastMove": "b5d3",
+  "moves": [
+   "b4d3",
+   "d4d3",
+   "b6b2"
+  ],
+  "rating": 1180,
+  "themes": [
+   "advantage",
+   "short",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 2,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0237",
+  "fen": "5r1k/pp2b1p1/8/3NP2p/7P/P3P1r1/4K3/R2R4 w - - 3 32",
+  "lastMove": "g8h8",
+  "moves": [
+   "d5e7",
+   "g3g2",
+   "e2d3"
+  ],
+  "rating": 1180,
+  "themes": [
+   "advantage",
+   "short",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 2,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0238",
+  "fen": "6k1/3n1ppp/2qP4/1b4P1/r3rQ1P/PpB5/7K/1R2RB2 w - - 0 32",
+  "lastMove": "e8e4",
+  "moves": [
+   "e1e4",
+   "a4e4",
+   "f1b5"
+  ],
+  "rating": 1180,
+  "themes": [
+   "advantage",
+   "short",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 2,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0239",
+  "fen": "8/p3k3/2p1p3/q4rr1/5N1p/Q6P/PPP2PP1/1R3K2 b - - 2 30",
+  "lastMove": "a4a3",
+  "moves": [
+   "a5a3",
+   "b2a3",
+   "f5f4"
+  ],
+  "rating": 1180,
+  "themes": [
+   "advantage",
+   "short",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 2,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0240",
+  "fen": "r1b1k1nr/p1q2ppp/2p1p3/2pp4/4Pb2/2NP4/PPPQBPPP/R1B1K2R w KQkq - 3 9",
+  "lastMove": "d6f4",
+  "moves": [
+   "d2f4",
+   "c7f4",
+   "c1f4"
+  ],
+  "rating": 1180,
+  "themes": [
+   "advantage",
+   "short",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 2,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0241",
+  "fen": "r1bq3k/5r1p/p1p1ppp1/1pPn4/P2P3P/3B1NQ1/1P3PP1/R3R1K1 w - - 6 22",
+  "lastMove": "d7c8",
+  "moves": [
+   "a4b5",
+   "c6b5",
+   "d3b5"
+  ],
+  "rating": 1180,
+  "themes": [
+   "advantage",
+   "short",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 2,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0242",
+  "fen": "r3rbk1/2N3pp/Pn6/3p1B2/1p2p3/2P4P/R5PK/4R3 b - - 1 32",
+  "lastMove": "g1h2",
+  "moves": [
+   "f8d6",
+   "g2g3",
+   "d6c7"
+  ],
+  "rating": 1180,
+  "themes": [
+   "advantage",
+   "short",
+   "middlegame",
+   "check"
+  ],
+  "nbMoves": 2,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0243",
+  "fen": "2r2r1k/1p1bqppp/1n1b4/3Pp3/p7/P1N1PN1P/1P1QB1P1/3R1R1K b - - 2 24",
+  "lastMove": "b5e2",
+  "moves": [
+   "e5e4",
+   "c3e4",
+   "e7e4"
+  ],
+  "rating": 1360,
+  "themes": [
+   "advantage",
+   "short",
+   "middlegame",
+   "quietMove"
+  ],
+  "nbMoves": 2,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0244",
+  "fen": "8/pP1rrp2/2b2Pkp/2pR4/2P1P1P1/2K5/1P2B2P/8 b - - 0 33",
+  "lastMove": "b6b7",
+  "moves": [
+   "e7e8",
+   "d5d7",
+   "c6d7"
+  ],
+  "rating": 1360,
+  "themes": [
+   "advantage",
+   "short",
+   "middlegame",
+   "quietMove"
+  ],
+  "nbMoves": 2,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0245",
+  "fen": "r1bqk2r/pppp1ppp/4p3/4P3/1bP5/5N2/nPQ2PPP/R1B1KB1R w KQkq - 0 9",
+  "lastMove": "c3a2",
+  "moves": [
+   "c1d2",
+   "b4d2",
+   "c2d2"
+  ],
+  "rating": 1360,
+  "themes": [
+   "advantage",
+   "short",
+   "opening",
+   "quietMove"
+  ],
+  "nbMoves": 2,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0246",
+  "fen": "r2qkb1r/pppbpppp/2n5/3p4/P2Pn2N/1P4PP/2P1PP2/RNBQKB1R b KQkq - 0 7",
+  "lastMove": "h2h3",
+  "moves": [
+   "e7e5",
+   "d4e5",
+   "f8b4"
+  ],
+  "rating": 1360,
+  "themes": [
+   "advantage",
+   "short",
+   "opening",
+   "quietMove"
+  ],
+  "nbMoves": 2,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0247",
+  "fen": "r2r2k1/2p2pp1/p6p/2q1nP2/b1p5/4B1QP/2P3P1/R4RK1 b - - 5 31",
+  "lastMove": "b1a1",
+  "moves": [
+   "c5c6",
+   "a1a4",
+   "d8d5"
+  ],
+  "rating": 1360,
+  "themes": [
+   "advantage",
+   "short",
+   "middlegame",
+   "quietMove"
+  ],
+  "nbMoves": 2,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0248",
+  "fen": "4r1k1/8/6p1/p1P1r3/6p1/1Q3qP1/P3PB2/2R1KN2 b - - 2 37",
+  "lastMove": "d1b3",
+  "moves": [
+   "f3b3",
+   "a2b3",
+   "e5e2",
+   "e1d1",
+   "e2f2"
+  ],
+  "rating": 1440,
+  "themes": [
+   "advantage",
+   "long",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 3,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0249",
+  "fen": "r1bqk2r/1p1n1ppp/p2bpn2/1BppB3/2P5/1P2PN2/P2P1PPP/RN1Q1RK1 b kq - 1 8",
+  "lastMove": "b2e5",
+  "moves": [
+   "d6e5",
+   "b5d7",
+   "f6d7",
+   "f3e5",
+   "d7e5"
+  ],
+  "rating": 1440,
+  "themes": [
+   "advantage",
+   "long",
+   "opening",
+   "capture"
+  ],
+  "nbMoves": 3,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0250",
+  "fen": "r1q1k1r1/1p3p1p/p2p1n2/2b1p3/4P2p/4BQ2/PPP2PP1/RN3RK1 w q - 0 16",
+  "lastMove": "d8c8",
+  "moves": [
+   "e3c5",
+   "h4h3",
+   "g2g3",
+   "c8g4",
+   "f3g4"
+  ],
+  "rating": 1440,
+  "themes": [
+   "advantage",
+   "long",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 3,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0251",
+  "fen": "r3kb1r/1p1b1ppp/p7/2pq4/1P1B4/N4N2/P4PPP/R2QK2R b KQkq - 0 13",
+  "lastMove": "b2b4",
+  "moves": [
+   "c5d4",
+   "e1g1",
+   "f8b4",
+   "a3c2",
+   "b4c3"
+  ],
+  "rating": 1440,
+  "themes": [
+   "advantage",
+   "long",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 3,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0252",
+  "fen": "2r1kr2/p2b3p/P2p4/4pP2/3q4/R1N2KR1/1P4P1/2B1QB2 b - - 0 29",
+  "lastMove": "f2f3",
+  "moves": [
+   "f8f5",
+   "f3e2",
+   "d7b5"
+  ],
+  "rating": 1460,
+  "themes": [
+   "advantage",
+   "short",
+   "middlegame",
+   "check",
+   "capture"
+  ],
+  "nbMoves": 2,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0253",
+  "fen": "1qr2rk1/3bppb1/p2p1npp/1p2n3/4P2B/2P2N1P/PPN2PP1/R2QRBK1 w - - 6 18",
+  "lastMove": "a7b8",
+  "moves": [
+   "f3e5",
+   "d6e5",
+   "h4f6",
+   "g7f6",
+   "d1d7",
+   "f8d8",
+   "d7g4"
+  ],
+  "rating": 1700,
+  "themes": [
+   "advantage",
+   "long",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 4,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0254",
+  "fen": "r1b1r1k1/ppp1q1bp/3p2pB/2P5/2P1n3/P6P/R1Q3PN/1B2R1K1 w - - 0 22",
+  "lastMove": "f7g6",
+  "moves": [
+   "h6g7",
+   "e7g7",
+   "e1e4",
+   "c8f5",
+   "e4e8",
+   "a8e8",
+   "c2d1"
+  ],
+  "rating": 1700,
+  "themes": [
+   "advantage",
+   "long",
+   "middlegame",
+   "capture"
+  ],
+  "nbMoves": 4,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ },
+ {
+  "id": "cm0255",
+  "fen": "3r4/1b4kp/p1R3p1/1pPnqp2/1P1r3P/R4B2/1Q3PP1/5NK1 w - - 6 39",
+  "lastMove": "c8b7",
+  "moves": [
+   "c6d6",
+   "d8d6",
+   "c5d6",
+   "d5f4",
+   "g2g3",
+   "f4h3",
+   "g1g2"
+  ],
+  "rating": 1880,
+  "themes": [
+   "advantage",
+   "long",
+   "middlegame",
+   "quietMove"
+  ],
+  "nbMoves": 4,
+  "source": {
+   "origin": "Chess Master generator (Stockfish self-play)",
+   "engine": "Stockfish 19 lite (stockfish npm 19.0.2), depth 16 check",
+   "generated": "2026-12-18"
+  }
+ }
+]
